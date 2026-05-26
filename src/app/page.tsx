@@ -310,11 +310,11 @@ const App: React.FC = () => {
             </div>
             <div className="md:w-2/3 text-lg text-gray-300 animated-card">
               <p className="mb-4">
-                I am a full-stack developer with over 2 years of experience
-                crafting dynamic and scalable web solutions. My expertise spans
-                from building responsive user interfaces with <i>React.js</i>{" "}
-                and <i>Next.js</i> to developing robust backend systems with{" "}
-                <i>Node.js</i> and <i>Express.js</i>.
+                Frontend-focused Full-Stack Developer with nearly 3 years of experience building scalable enterprise applications and high
+performance web solutions using React.js, Next.js, TypeScript, and Redux. Skilled in frontend architecture, RESTful API 
+integration, CI/CD workflows, unit and integration testing, and Agile/Scrum development practices. Hands-on experience with 
+Node.js, Express.js, MongoDB, and MySQL, with growing expertise in backend development and cloud technologies. Strong 
+foundation in clean code, problem-solving, and delivering optimized, maintainable software solutions.
               </p>
               <p>
                 I am proficient in database management using <i>MySQL</i> and
